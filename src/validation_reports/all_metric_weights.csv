@@ -1,0 +1,115 @@
+Sector,Category,Metric,Sub_Weight,Category_Weight,Effective_Weight
+manufacturing,Financial Metrics,Revenue Growth,0.22,0.4,0.088
+services,Financial Metrics,Revenue Growth,0.22,0.35,0.077
+trading,Financial Metrics,Revenue Growth,0.22,0.3,0.066
+healthcare,Financial Metrics,Revenue Growth,0.22,0.35,0.077
+it,Financial Metrics,Revenue Growth,0.22,0.3,0.066
+general,Financial Metrics,Revenue Growth,0.22,0.35,0.077
+manufacturing,Financial Metrics,EBITDA Margin,0.22,0.4,0.088
+services,Financial Metrics,EBITDA Margin,0.22,0.35,0.077
+trading,Financial Metrics,EBITDA Margin,0.22,0.3,0.066
+healthcare,Financial Metrics,EBITDA Margin,0.22,0.35,0.077
+it,Financial Metrics,EBITDA Margin,0.22,0.3,0.066
+general,Financial Metrics,EBITDA Margin,0.22,0.35,0.077
+manufacturing,Financial Metrics,ROE,0.18,0.4,0.072
+services,Financial Metrics,ROE,0.18,0.35,0.063
+trading,Financial Metrics,ROE,0.18,0.3,0.054
+healthcare,Financial Metrics,ROE,0.18,0.35,0.063
+it,Financial Metrics,ROE,0.18,0.3,0.054
+general,Financial Metrics,ROE,0.18,0.35,0.063
+manufacturing,Financial Metrics,ROCE,0.18,0.4,0.072
+services,Financial Metrics,ROCE,0.18,0.35,0.063
+trading,Financial Metrics,ROCE,0.18,0.3,0.054
+healthcare,Financial Metrics,ROCE,0.18,0.35,0.063
+it,Financial Metrics,ROCE,0.18,0.3,0.054
+general,Financial Metrics,ROCE,0.18,0.35,0.063
+manufacturing,Financial Metrics,Receivables Turnover,0.1,0.4,0.04
+services,Financial Metrics,Receivables Turnover,0.1,0.35,0.035
+trading,Financial Metrics,Receivables Turnover,0.1,0.3,0.03
+healthcare,Financial Metrics,Receivables Turnover,0.1,0.35,0.035
+it,Financial Metrics,Receivables Turnover,0.1,0.3,0.03
+general,Financial Metrics,Receivables Turnover,0.1,0.35,0.035
+manufacturing,Financial Metrics,DSO,0.1,0.4,0.04
+services,Financial Metrics,DSO,0.1,0.35,0.035
+trading,Financial Metrics,DSO,0.1,0.3,0.03
+healthcare,Financial Metrics,DSO,0.1,0.35,0.035
+it,Financial Metrics,DSO,0.1,0.3,0.03
+general,Financial Metrics,DSO,0.1,0.35,0.035
+manufacturing,Banking & Creditworthiness,Quick Ratio,0.2,0.35,0.07
+services,Banking & Creditworthiness,Quick Ratio,0.2,0.35,0.07
+trading,Banking & Creditworthiness,Quick Ratio,0.2,0.45,0.09
+healthcare,Banking & Creditworthiness,Quick Ratio,0.2,0.3,0.06
+it,Banking & Creditworthiness,Quick Ratio,0.2,0.25,0.05
+general,Banking & Creditworthiness,Quick Ratio,0.2,0.35,0.07
+manufacturing,Banking & Creditworthiness,Current Ratio,0.18,0.35,0.063
+services,Banking & Creditworthiness,Current Ratio,0.18,0.35,0.063
+trading,Banking & Creditworthiness,Current Ratio,0.18,0.45,0.081
+healthcare,Banking & Creditworthiness,Current Ratio,0.18,0.3,0.054
+it,Banking & Creditworthiness,Current Ratio,0.18,0.25,0.045
+general,Banking & Creditworthiness,Current Ratio,0.18,0.35,0.063
+manufacturing,Banking & Creditworthiness,D/E Ratio,0.22,0.35,0.077
+services,Banking & Creditworthiness,D/E Ratio,0.22,0.35,0.077
+trading,Banking & Creditworthiness,D/E Ratio,0.22,0.45,0.099
+healthcare,Banking & Creditworthiness,D/E Ratio,0.22,0.3,0.066
+it,Banking & Creditworthiness,D/E Ratio,0.22,0.25,0.055
+general,Banking & Creditworthiness,D/E Ratio,0.22,0.35,0.077
+manufacturing,Banking & Creditworthiness,Interest Coverage,0.22,0.35,0.077
+services,Banking & Creditworthiness,Interest Coverage,0.22,0.35,0.077
+trading,Banking & Creditworthiness,Interest Coverage,0.22,0.45,0.099
+healthcare,Banking & Creditworthiness,Interest Coverage,0.22,0.3,0.066
+it,Banking & Creditworthiness,Interest Coverage,0.22,0.25,0.055
+general,Banking & Creditworthiness,Interest Coverage,0.22,0.35,0.077
+manufacturing,Banking & Creditworthiness,DSR,0.18,0.35,0.063
+services,Banking & Creditworthiness,DSR,0.18,0.35,0.063
+trading,Banking & Creditworthiness,DSR,0.18,0.45,0.081
+healthcare,Banking & Creditworthiness,DSR,0.18,0.3,0.054
+it,Banking & Creditworthiness,DSR,0.18,0.25,0.045
+general,Banking & Creditworthiness,DSR,0.18,0.35,0.063
+manufacturing,Business Health & Risk Factors,Business Vintage,0.18,0.25,0.045
+services,Business Health & Risk Factors,Business Vintage,0.18,0.3,0.054
+trading,Business Health & Risk Factors,Business Vintage,0.18,0.25,0.045
+healthcare,Business Health & Risk Factors,Business Vintage,0.18,0.35,0.063
+it,Business Health & Risk Factors,Business Vintage,0.18,0.45,0.081
+general,Business Health & Risk Factors,Business Vintage,0.18,0.3,0.054
+manufacturing,Business Health & Risk Factors,Altman Z-Score,0.22,0.25,0.055
+services,Business Health & Risk Factors,Altman Z-Score,0.22,0.3,0.066
+trading,Business Health & Risk Factors,Altman Z-Score,0.22,0.25,0.055
+healthcare,Business Health & Risk Factors,Altman Z-Score,0.22,0.35,0.077
+it,Business Health & Risk Factors,Altman Z-Score,0.22,0.45,0.099
+general,Business Health & Risk Factors,Altman Z-Score,0.22,0.3,0.066
+manufacturing,Business Health & Risk Factors,Customer Profile,0.12,0.25,0.03
+services,Business Health & Risk Factors,Customer Profile,0.12,0.3,0.036
+trading,Business Health & Risk Factors,Customer Profile,0.12,0.25,0.03
+healthcare,Business Health & Risk Factors,Customer Profile,0.12,0.35,0.042
+it,Business Health & Risk Factors,Customer Profile,0.12,0.45,0.054
+general,Business Health & Risk Factors,Customer Profile,0.12,0.3,0.036
+manufacturing,Business Health & Risk Factors,Industry Outlook,0.12,0.25,0.03
+services,Business Health & Risk Factors,Industry Outlook,0.12,0.3,0.036
+trading,Business Health & Risk Factors,Industry Outlook,0.12,0.25,0.03
+healthcare,Business Health & Risk Factors,Industry Outlook,0.12,0.35,0.042
+it,Business Health & Risk Factors,Industry Outlook,0.12,0.45,0.054
+general,Business Health & Risk Factors,Industry Outlook,0.12,0.3,0.036
+manufacturing,Business Health & Risk Factors,Compliance Risk,0.12,0.25,0.03
+services,Business Health & Risk Factors,Compliance Risk,0.12,0.3,0.036
+trading,Business Health & Risk Factors,Compliance Risk,0.12,0.25,0.03
+healthcare,Business Health & Risk Factors,Compliance Risk,0.12,0.35,0.042
+it,Business Health & Risk Factors,Compliance Risk,0.12,0.45,0.054
+general,Business Health & Risk Factors,Compliance Risk,0.12,0.3,0.036
+manufacturing,Business Health & Risk Factors,GST Seasonality,0.12,0.25,0.03
+services,Business Health & Risk Factors,GST Seasonality,0.12,0.3,0.036
+trading,Business Health & Risk Factors,GST Seasonality,0.12,0.25,0.03
+healthcare,Business Health & Risk Factors,GST Seasonality,0.12,0.35,0.042
+it,Business Health & Risk Factors,GST Seasonality,0.12,0.45,0.054
+general,Business Health & Risk Factors,GST Seasonality,0.12,0.3,0.036
+manufacturing,Business Health & Risk Factors,Customer Concentration,0.06,0.25,0.015
+services,Business Health & Risk Factors,Customer Concentration,0.06,0.3,0.018
+trading,Business Health & Risk Factors,Customer Concentration,0.06,0.25,0.015
+healthcare,Business Health & Risk Factors,Customer Concentration,0.06,0.35,0.021
+it,Business Health & Risk Factors,Customer Concentration,0.06,0.45,0.027
+general,Business Health & Risk Factors,Customer Concentration,0.06,0.3,0.018
+manufacturing,Business Health & Risk Factors,Supplier Concentration,0.06,0.25,0.015
+services,Business Health & Risk Factors,Supplier Concentration,0.06,0.3,0.018
+trading,Business Health & Risk Factors,Supplier Concentration,0.06,0.25,0.015
+healthcare,Business Health & Risk Factors,Supplier Concentration,0.06,0.35,0.021
+it,Business Health & Risk Factors,Supplier Concentration,0.06,0.45,0.027
+general,Business Health & Risk Factors,Supplier Concentration,0.06,0.3,0.018

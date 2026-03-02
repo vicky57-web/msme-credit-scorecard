@@ -1,0 +1,2 @@
+Segment,Model,R2,MAE,RMSE,MAPE_%,CV_Mean,CV_Std,N_Rows,Rating
+Overall,XGBRegressor,0.8296,0.1232,0.1538,3.53,0.8005,0.0249,500,EXCELLENT

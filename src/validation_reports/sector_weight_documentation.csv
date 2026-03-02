@@ -1,0 +1,19 @@
+Sector,Category,Weight
+manufacturing,Financial Metrics,0.4
+manufacturing,Banking & Creditworthiness,0.35
+manufacturing,Business Health & Risk Factors,0.25
+services,Financial Metrics,0.35
+services,Banking & Creditworthiness,0.35
+services,Business Health & Risk Factors,0.3
+trading,Financial Metrics,0.3
+trading,Banking & Creditworthiness,0.45
+trading,Business Health & Risk Factors,0.25
+healthcare,Financial Metrics,0.35
+healthcare,Banking & Creditworthiness,0.3
+healthcare,Business Health & Risk Factors,0.35
+it,Financial Metrics,0.3
+it,Banking & Creditworthiness,0.25
+it,Business Health & Risk Factors,0.45
+general,Financial Metrics,0.35
+general,Banking & Creditworthiness,0.35
+general,Business Health & Risk Factors,0.3

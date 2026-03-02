@@ -1,0 +1,5 @@
+Level,Name,N_Criteria,Consistency_Ratio,Is_Consistent,Status
+MAIN,Overall Category Weights,3,-0.0,True,✅ OK
+SUB,Financial Metrics,6,-0.0,True,✅ OK
+SUB,Banking & Creditworthiness,5,-0.0,True,✅ OK
+SUB,Business Health & Risk Factors,8,-0.0,True,✅ OK

@@ -1,0 +1,65 @@
+[server]
+headless = true
+
+[theme]
+base = "light"
+primaryColor = "#1A3A6B"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+```
+
+---
+
+## 🚀 STEP 5 — GitHub pe push karo
+
+Command Prompt mein **ek ek line** run karo:
+```
+cd D:\Aadiswan_scorecard
+```
+```
+git init
+```
+```
+git add .
+```
+```
+git commit -m "MSME Credit Scorecard - Deploy"
+```
+```
+git branch -M main
+```
+```
+git remote add origin https://github.com/vicky57-web/msme-credit-scorecard.git
+```
+```
+git push -u origin main
+```
+
+> 📌 **GitHub password maange toh** — Token chahiye:
+> 1. github.com → Settings → Developer Settings → Personal Access Tokens → Tokens (classic)
+> 2. **Generate new token** → `repo` tick → Generate → Copy
+> 3. Password ki jagah woh token paste karo
+
+---
+
+## 🚀 STEP 6 — Streamlit Cloud pe Deploy
+
+1. **https://share.streamlit.io** → Sign in with GitHub (vicky57-web)
+2. **"Create app"** click karo
+3. Fill karo:
+
+| Field | Value |
+|-------|-------|
+| Repository | `vicky57-web/msme-credit-scorecard` |
+| Branch | `main` |
+| Main file path | `src/streamlit_app.py` |
+| App URL | `msme-scorecard` *(optional)* |
+
+4. **"Deploy!"** → 3-5 min mein live ✅
+
+---
+
+**Live URL milega:**
+```
+https://msme-scorecard.streamlit.app
