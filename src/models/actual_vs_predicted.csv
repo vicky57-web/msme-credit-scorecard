@@ -1,501 +1,501 @@
-Company,Sector,Actual_AHP,Predicted_ML,Abs_Difference,Actual_Grade,Predicted_Grade
-Apex Associates 151,general,2.692,3.0028,0.3108,C,C
-Apex Associates 169,healthcare,2.54,2.5537,0.0137,C,C
-Apex Associates 455,general,3.643,3.757,0.114,B,B
-Apex Associates 93,general,3.49,3.4743,0.0157,B,B
-Apex Corp 121,services,3.585,3.5822,0.0028,B,B
-Apex Corp 167,general,3.466,3.4632,0.0028,B,B
-Apex Corp 215,services,3.634,3.6716,0.0376,B,B
-Apex Corp 406,general,3.744,3.7134,0.0306,B,B
-Apex Corp 496,trading,3.081,3.0785,0.0025,C,C
-Apex Enterprises 213,general,3.848,3.8054,0.0426,B,B
-Apex Enterprises 385,trading,3.445,3.4615,0.0165,B,B
-Apex Enterprises 390,general,3.263,3.4685,0.2055,C,B
-Apex Enterprises 422,manufacturing,3.569,3.573,0.004,B,B
-Apex Industries 417,services,3.272,3.2528,0.0192,C,C
-Apex Industries 82,services,3.404,3.4376,0.0336,B,B
-Apex Manufacturing 348,general,3.362,3.2836,0.0784,B,C
-Apex Manufacturing 409,general,3.652,3.6603,0.0083,B,B
-Apex Manufacturing 495,services,3.789,3.7727,0.0163,B,B
-Apex Pvt Ltd 114,services,3.59,3.5749,0.0151,B,B
-Apex Pvt Ltd 166,general,4.295,4.2847,0.0103,A,A
-Apex Pvt Ltd 242,manufacturing,3.315,3.3244,0.0094,B,B
-Apex Solutions 220,services,3.848,3.8469,0.0011,B,B
-Apex Solutions 328,manufacturing,3.324,3.3172,0.0068,B,B
-Apex Systems 35,trading,3.441,3.4145,0.0265,B,B
-Apex Systems 462,general,3.211,3.2137,0.0027,C,C
-Apex Systems 477,healthcare,3.641,3.6196,0.0214,B,B
-Apex Traders 168,manufacturing,3.885,3.8859,0.0009,B,B
-Apex Traders 177,manufacturing,3.201,3.2136,0.0126,C,C
-Apex Traders 326,general,3.405,3.407,0.002,B,B
-Apex Traders 356,trading,3.503,3.5057,0.0027,B,B
-Apex Traders 392,general,3.251,3.1285,0.1225,C,C
-Apex Traders 65,healthcare,3.518,3.5424,0.0244,B,B
-Apex Works 14,general,3.228,3.235,0.007,C,C
-Apex Works 245,healthcare,3.502,3.7081,0.2061,B,B
-Bharat Associates 116,general,4.063,4.0477,0.0153,A,A
-Bharat Associates 6,general,3.624,3.6218,0.0022,B,B
-Bharat Corp 197,healthcare,3.549,3.526,0.023,B,B
-Bharat Corp 368,general,3.658,3.6457,0.0123,B,B
-Bharat Corp 492,healthcare,3.165,3.1592,0.0058,C,C
-Bharat Enterprises 117,general,3.965,3.8906,0.0744,B,B
-Bharat Enterprises 122,trading,3.173,3.1821,0.0091,C,C
-Bharat Enterprises 149,trading,3.365,3.3822,0.0172,B,B
-Bharat Industries 170,trading,3.569,3.5698,0.0008,B,B
-Bharat Industries 272,manufacturing,3.489,3.4909,0.0019,B,B
-Bharat Industries 441,healthcare,3.604,3.5849,0.0191,B,B
-Bharat Manufacturing 216,healthcare,3.54,3.5373,0.0027,B,B
-Bharat Manufacturing 268,manufacturing,3.641,3.4924,0.1486,B,B
-Bharat Manufacturing 349,general,2.96,2.9608,0.0008,C,C
-Bharat Manufacturing 378,services,4.263,4.2233,0.0397,A,A
-Bharat Manufacturing 383,services,2.768,2.7623,0.0057,C,C
-Bharat Systems 358,services,3.937,3.948,0.011,B,B
-Bharat Traders 414,services,2.96,2.9621,0.0021,C,C
-Bharat Traders 81,general,3.624,3.5996,0.0244,B,B
-Bharat Works 133,trading,3.833,3.8565,0.0235,B,B
-Bharat Works 71,manufacturing,4.254,4.2013,0.0527,A,A
-Bharat Works 90,services,3.541,3.3547,0.1863,B,B
-Bharat Works 94,services,3.546,3.5785,0.0325,B,B
-Excel Associates 222,healthcare,3.765,3.7701,0.0051,B,B
-Excel Associates 321,general,4.4,4.3717,0.0283,A,A
-Excel Associates 379,services,3.964,3.9639,0.0001,B,B
-Excel Associates 62,general,3.426,3.4417,0.0157,B,B
-Excel Corp 415,general,3.926,3.936,0.01,B,B
-Excel Enterprises 185,trading,3.971,3.9671,0.0039,B,B
-Excel Enterprises 275,general,3.577,3.5465,0.0305,B,B
-Excel Enterprises 341,healthcare,3.297,3.3009,0.0039,C,B
-Excel Enterprises 88,healthcare,3.842,3.8401,0.0019,B,B
-Excel Industries 131,general,3.518,3.5282,0.0102,B,B
-Excel Industries 192,trading,3.618,3.5869,0.0311,B,B
-Excel Industries 207,general,3.847,3.8807,0.0337,B,B
-Excel Industries 22,trading,2.741,2.9703,0.2293,C,C
-Excel Industries 316,services,3.627,3.7502,0.1232,B,B
-Excel Manufacturing 110,general,3.969,3.9621,0.0069,B,B
-Excel Manufacturing 312,services,3.55,3.6836,0.1336,B,B
-Excel Manufacturing 473,services,3.079,3.3992,0.3202,C,B
-Excel Pvt Ltd 295,healthcare,3.459,3.4468,0.0122,B,B
-Excel Pvt Ltd 435,trading,2.851,2.9468,0.0958,C,C
-Excel Pvt Ltd 78,general,3.909,3.9157,0.0067,B,B
-Excel Solutions 1,services,3.765,3.6787,0.0863,B,B
-Excel Solutions 219,services,3.716,3.4565,0.2595,B,B
-Excel Solutions 251,healthcare,3.978,3.8289,0.1491,B,B
-Excel Solutions 281,manufacturing,3.296,3.279,0.017,C,C
-Excel Solutions 304,services,3.948,3.9316,0.0164,B,B
-Excel Solutions 497,general,3.719,3.6036,0.1154,B,B
-Excel Systems 135,services,3.601,3.5971,0.0039,B,B
-Excel Systems 198,general,4.053,3.7794,0.2736,A,B
-Excel Systems 199,general,3.474,3.4759,0.0019,B,B
-Excel Systems 229,general,3.248,3.2157,0.0323,C,C
-Excel Systems 253,general,3.688,3.6784,0.0096,B,B
-Excel Systems 314,general,3.146,3.1282,0.0178,C,C
-Excel Systems 334,services,3.485,3.4884,0.0034,B,B
-Excel Systems 4,general,4.304,4.1373,0.1667,A,A
-Excel Systems 404,general,4.043,4.0376,0.0054,A,A
-Excel Traders 336,services,3.535,3.5476,0.0126,B,B
-Excel Traders 500,general,3.515,3.4481,0.0669,B,B
-Excel Works 203,general,3.685,3.696,0.011,B,B
-Excel Works 311,services,3.496,3.5067,0.0107,B,B
-Excel Works 357,general,3.613,3.5931,0.0199,B,B
-Excel Works 475,general,3.572,3.5853,0.0133,B,B
-Excel Works 499,trading,3.418,3.4152,0.0028,B,B
-Excel Works 87,trading,4.322,4.2873,0.0347,A,A
-Global Corp 9,services,3.137,3.1591,0.0221,C,C
-Global Enterprises 164,healthcare,3.22,3.1919,0.0281,C,C
-Global Enterprises 266,trading,3.207,3.1882,0.0188,C,C
-Global Enterprises 388,healthcare,2.843,2.8839,0.0409,C,C
-Global Industries 112,healthcare,3.488,3.6182,0.1302,B,B
-Global Industries 186,services,3.384,3.386,0.002,B,B
-Global Industries 200,healthcare,3.864,3.884,0.02,B,B
-Global Industries 407,services,4.003,3.9924,0.0106,A,B
-Global Manufacturing 19,general,3.767,3.7531,0.0139,B,B
-Global Manufacturing 244,general,3.815,3.8338,0.0188,B,B
-Global Pvt Ltd 136,general,3.774,3.807,0.033,B,B
-Global Pvt Ltd 20,trading,4.169,4.1313,0.0377,A,A
-Global Pvt Ltd 467,general,3.874,3.8644,0.0096,B,B
-Global Pvt Ltd 468,general,3.972,3.9781,0.0061,B,B
-Global Pvt Ltd 5,healthcare,3.341,3.3478,0.0068,B,B
-Global Pvt Ltd 92,general,3.754,3.7453,0.0087,B,B
-Global Solutions 145,manufacturing,3.989,4.0031,0.0141,B,A
-Global Solutions 351,manufacturing,3.292,3.2998,0.0078,C,C
-Global Solutions 400,services,3.695,3.7225,0.0275,B,B
-Global Systems 126,services,2.968,3.0075,0.0395,C,C
-Global Systems 243,general,2.98,2.9788,0.0012,C,C
-Global Systems 305,services,3.482,3.477,0.005,B,B
-Global Traders 127,manufacturing,3.707,3.727,0.02,B,B
-Global Traders 144,manufacturing,3.781,3.7788,0.0022,B,B
-Global Traders 440,general,3.719,3.5938,0.1252,B,B
-Global Traders 443,general,3.411,3.4033,0.0077,B,B
-Global Traders 471,services,3.686,3.698,0.012,B,B
-Global Traders 54,general,4.498,4.4908,0.0072,A,A
-Global Works 154,general,3.919,3.9112,0.0078,B,B
-Global Works 158,services,3.34,3.349,0.009,B,B
-Global Works 210,general,3.29,3.275,0.015,C,C
-Global Works 280,general,3.414,3.5228,0.1088,B,B
-Global Works 303,manufacturing,3.996,4.0135,0.0175,B,A
-Global Works 342,manufacturing,3.808,3.8066,0.0014,B,B
-Indo Associates 29,services,2.671,2.6827,0.0117,C,C
-Indo Associates 360,general,3.652,3.6644,0.0124,B,B
-Indo Associates 64,services,3.619,3.6213,0.0023,B,B
-Indo Corp 109,manufacturing,3.436,3.4454,0.0094,B,B
-Indo Enterprises 139,general,4.293,4.282,0.011,A,A
-Indo Enterprises 172,services,2.985,2.9814,0.0036,C,C
-Indo Enterprises 183,trading,4.196,4.1961,0.0001,A,A
-Indo Enterprises 294,services,3.577,3.5889,0.0119,B,B
-Indo Enterprises 319,services,3.587,3.5904,0.0034,B,B
-Indo Enterprises 408,general,4.043,4.0543,0.0113,A,A
-Indo Industries 24,services,3.883,3.8809,0.0021,B,B
-Indo Industries 416,general,3.838,3.8186,0.0194,B,B
-Indo Industries 60,general,3.968,3.9544,0.0136,B,B
-Indo Manufacturing 176,manufacturing,3.383,3.3753,0.0077,B,B
-Indo Manufacturing 233,trading,4.056,3.8698,0.1862,A,B
-Indo Manufacturing 361,services,3.908,3.8713,0.0367,B,B
-Indo Manufacturing 366,manufacturing,4.163,4.1433,0.0197,A,A
-Indo Pvt Ltd 103,trading,2.752,2.7657,0.0137,C,C
-Indo Pvt Ltd 17,manufacturing,3.467,3.4727,0.0057,B,B
-Indo Pvt Ltd 28,services,4.26,4.2195,0.0405,A,A
-Indo Pvt Ltd 463,healthcare,3.216,3.3733,0.1573,C,B
-Indo Pvt Ltd 58,trading,2.906,3.0805,0.1745,C,C
-Indo Solutions 264,services,3.264,3.2729,0.0089,C,C
-Indo Solutions 363,general,3.99,3.9929,0.0029,B,B
-Indo Solutions 85,manufacturing,2.722,2.7256,0.0036,C,C
-Indo Systems 137,trading,3.425,3.4613,0.0363,B,B
-Indo Systems 224,trading,4.244,4.2324,0.0116,A,A
-Indo Systems 228,trading,3.334,3.3315,0.0025,B,B
-Indo Systems 338,manufacturing,3.475,3.4758,0.0008,B,B
-Indo Systems 474,services,3.603,3.5688,0.0342,B,B
-Indo Traders 16,trading,3.534,3.5579,0.0239,B,B
-Indo Traders 269,trading,3.437,3.4515,0.0145,B,B
-Indo Traders 332,services,3.761,3.7656,0.0046,B,B
-Indo Traders 487,healthcare,3.041,3.042,0.001,C,C
-Indo Works 178,general,3.97,3.9583,0.0117,B,B
-Indo Works 302,healthcare,3.029,3.0242,0.0048,C,C
-Indo Works 308,general,3.577,3.5741,0.0029,B,B
-Indo Works 42,healthcare,3.774,3.7804,0.0064,B,B
-Krishna Associates 461,healthcare,4.112,4.0761,0.0359,A,A
-Krishna Corp 118,services,2.91,2.9972,0.0872,C,C
-Krishna Corp 188,general,3.589,3.5978,0.0088,B,B
-Krishna Corp 209,healthcare,2.879,2.8774,0.0016,C,C
-Krishna Corp 436,general,3.329,3.3558,0.0268,B,B
-Krishna Corp 484,manufacturing,3.455,3.4593,0.0043,B,B
-Krishna Corp 98,services,3.169,3.169,0.0,C,C
-Krishna Enterprises 247,healthcare,3.419,3.4163,0.0027,B,B
-Krishna Enterprises 343,manufacturing,3.821,3.6333,0.1877,B,B
-Krishna Enterprises 369,trading,2.798,2.8061,0.0081,C,C
-Krishna Enterprises 382,manufacturing,3.963,4.0074,0.0444,B,A
-Krishna Industries 236,services,3.907,3.9127,0.0057,B,B
-Krishna Industries 420,general,3.504,3.4987,0.0053,B,B
-Krishna Manufacturing 241,manufacturing,3.649,3.8126,0.1636,B,B
-Krishna Manufacturing 306,trading,3.587,3.5943,0.0073,B,B
-Krishna Manufacturing 412,manufacturing,3.101,3.0713,0.0297,C,C
-Krishna Manufacturing 45,services,3.282,3.2854,0.0034,C,C
-Krishna Pvt Ltd 70,healthcare,3.529,3.551,0.022,B,B
-Krishna Pvt Ltd 74,manufacturing,3.08,3.0832,0.0032,C,C
-Krishna Solutions 483,trading,3.21,3.242,0.032,C,C
-Krishna Systems 193,trading,4.081,4.0765,0.0045,A,A
-Krishna Systems 257,services,3.979,3.8541,0.1249,B,B
-Krishna Systems 72,general,3.307,3.3608,0.0538,B,B
-Krishna Traders 182,manufacturing,3.948,3.9582,0.0102,B,B
-Krishna Traders 227,trading,3.059,3.0621,0.0031,C,C
-Krishna Traders 30,general,3.603,3.6078,0.0048,B,B
-Krishna Works 232,services,3.928,3.9259,0.0021,B,B
-Krishna Works 317,healthcare,3.47,3.4774,0.0074,B,B
-Krishna Works 353,manufacturing,3.155,3.1549,0.0001,C,C
-Krishna Works 434,general,3.598,3.6043,0.0063,B,B
-Krishna Works 454,manufacturing,3.251,3.2451,0.0059,C,C
-Krishna Works 472,general,3.398,3.3931,0.0049,B,B
-Modern Associates 276,services,3.962,3.8902,0.0718,B,B
-Modern Associates 364,trading,3.926,3.918,0.008,B,B
-Modern Associates 427,manufacturing,3.528,3.5546,0.0266,B,B
-Modern Associates 97,healthcare,3.526,3.5096,0.0164,B,B
-Modern Corp 211,services,3.763,3.768,0.005,B,B
-Modern Corp 254,general,3.67,3.7612,0.0912,B,B
-Modern Corp 470,services,3.975,3.9386,0.0364,B,B
-Modern Enterprises 235,healthcare,3.655,3.7955,0.1405,B,B
-Modern Enterprises 259,healthcare,3.068,3.0603,0.0077,C,C
-Modern Industries 365,general,3.118,3.1273,0.0093,C,C
-Modern Industries 38,healthcare,3.972,3.9279,0.0441,B,B
-Modern Industries 405,healthcare,3.466,3.4575,0.0085,B,B
-Modern Manufacturing 250,general,3.649,3.6601,0.0111,B,B
-Modern Manufacturing 26,services,3.868,3.8669,0.0011,B,B
-Modern Manufacturing 282,manufacturing,3.686,3.6894,0.0034,B,B
-Modern Manufacturing 347,healthcare,4.18,4.1919,0.0119,A,A
-Modern Pvt Ltd 56,services,3.823,3.8408,0.0178,B,B
-Modern Pvt Ltd 69,services,4.238,4.2434,0.0054,A,A
-Modern Solutions 102,general,3.499,3.4906,0.0084,B,B
-Modern Solutions 39,manufacturing,3.54,3.5376,0.0024,B,B
-Modern Solutions 457,services,4.31,4.3228,0.0128,A,A
-Modern Systems 212,services,4.044,4.0132,0.0308,A,A
-Modern Systems 278,healthcare,3.27,3.2592,0.0108,C,C
-Modern Systems 313,manufacturing,3.35,3.3535,0.0035,B,B
-Modern Systems 318,services,3.59,3.6108,0.0208,B,B
-Modern Traders 189,services,3.665,3.6763,0.0113,B,B
-Modern Traders 258,manufacturing,3.652,3.6532,0.0012,B,B
-Modern Traders 335,healthcare,3.762,3.7242,0.0378,B,B
-Modern Traders 396,services,3.549,3.5638,0.0148,B,B
-Modern Traders 424,general,3.126,3.146,0.02,C,C
-Modern Traders 481,trading,3.694,3.673,0.021,B,B
-Modern Traders 73,general,4.149,4.1471,0.0019,A,A
-Modern Works 25,general,3.607,3.624,0.017,B,B
-Modern Works 322,manufacturing,4.065,4.0733,0.0083,A,A
-Modern Works 384,trading,2.446,2.9885,0.5425,D,C
-Modern Works 453,general,3.456,3.4608,0.0048,B,B
-Modern Works 488,services,3.894,3.9136,0.0196,B,B
-Modern Works 57,manufacturing,3.801,3.8186,0.0176,B,B
-Modern Works 83,trading,4.187,4.1748,0.0122,A,A
-National Associates 201,general,3.392,3.3874,0.0046,B,B
-National Associates 238,general,3.806,3.7949,0.0111,B,B
-National Associates 344,healthcare,3.586,3.5909,0.0049,B,B
-National Associates 50,trading,3.3,3.2874,0.0126,B,C
-National Associates 59,services,3.563,3.575,0.012,B,B
-National Corp 123,healthcare,3.393,3.4061,0.0131,B,B
-National Corp 299,manufacturing,3.776,3.762,0.014,B,B
-National Enterprises 297,general,3.585,3.5808,0.0042,B,B
-National Enterprises 370,general,3.756,3.7358,0.0202,B,B
-National Industries 134,general,3.897,3.8976,0.0006,B,B
-National Industries 352,general,3.468,3.4712,0.0032,B,B
-National Industries 482,general,4.258,4.2295,0.0285,A,A
-National Pvt Ltd 49,general,3.529,3.5298,0.0008,B,B
-National Solutions 138,manufacturing,3.724,3.7291,0.0051,B,B
-National Solutions 330,general,3.292,3.2836,0.0084,C,C
-National Solutions 367,general,3.35,3.3425,0.0075,B,B
-National Solutions 480,general,4.156,4.168,0.012,A,A
-National Systems 187,services,3.775,3.7664,0.0086,B,B
-National Systems 449,general,2.856,2.8745,0.0185,C,C
-National Traders 296,manufacturing,3.962,4.0588,0.0968,B,A
-National Works 143,manufacturing,3.238,3.2273,0.0107,C,C
-National Works 47,general,3.803,3.8063,0.0033,B,B
-Om Associates 40,healthcare,3.081,3.0822,0.0012,C,C
-Om Associates 43,general,3.442,3.4313,0.0107,B,B
-Om Associates 464,services,3.703,3.6986,0.0044,B,B
-Om Associates 466,manufacturing,3.196,3.2828,0.0868,C,C
-Om Associates 498,services,3.424,3.4301,0.0061,B,B
-Om Corp 237,general,4.397,4.361,0.036,A,A
-Om Enterprises 101,general,2.86,2.8698,0.0098,C,C
-Om Enterprises 31,healthcare,4.224,4.2297,0.0057,A,A
-Om Enterprises 399,trading,3.722,3.7163,0.0057,B,B
-Om Enterprises 401,healthcare,3.319,3.3146,0.0044,B,B
-Om Enterprises 456,general,3.328,3.3391,0.0111,B,B
-Om Industries 156,trading,3.555,3.5704,0.0154,B,B
-Om Industries 279,trading,4.226,4.0567,0.1693,A,A
-Om Industries 450,services,3.843,3.7789,0.0641,B,B
-Om Industries 469,healthcare,3.832,3.8395,0.0075,B,B
-Om Manufacturing 141,general,3.637,3.7544,0.1174,B,B
-Om Manufacturing 161,general,3.849,3.812,0.037,B,B
-Om Manufacturing 181,general,3.81,3.7889,0.0211,B,B
-Om Manufacturing 293,manufacturing,3.954,3.9462,0.0078,B,B
-Om Manufacturing 77,services,3.163,3.1672,0.0042,C,C
-Om Manufacturing 95,manufacturing,3.47,3.4671,0.0029,B,B
-Om Pvt Ltd 41,manufacturing,2.871,2.8882,0.0172,C,C
-Om Solutions 248,healthcare,3.531,3.5323,0.0013,B,B
-Om Systems 86,general,4.383,4.3611,0.0219,A,A
-Om Traders 206,general,3.817,3.7973,0.0197,B,B
-Om Traders 221,general,3.664,3.6574,0.0066,B,B
-Om Traders 225,services,3.394,3.3955,0.0015,B,B
-Om Traders 419,general,3.43,3.4432,0.0132,B,B
-Om Works 153,services,3.703,3.6826,0.0204,B,B
-Om Works 398,services,3.35,3.3588,0.0088,B,B
-Om Works 410,general,3.68,3.6754,0.0046,B,B
-Om Works 478,healthcare,3.572,3.5862,0.0142,B,B
-Prime Associates 162,services,3.674,3.6808,0.0068,B,B
-Prime Associates 339,general,3.141,3.1415,0.0005,C,C
-Prime Corp 331,general,3.004,3.0155,0.0115,C,C
-Prime Corp 36,healthcare,3.609,3.6279,0.0189,B,B
-Prime Enterprises 100,manufacturing,3.447,3.4402,0.0068,B,B
-Prime Enterprises 159,general,3.418,3.4056,0.0124,B,B
-Prime Enterprises 160,services,2.882,2.8704,0.0116,C,C
-Prime Industries 120,trading,3.269,3.424,0.155,C,B
-Prime Industries 223,services,4.307,4.2981,0.0089,A,A
-Prime Industries 290,general,4.137,4.1419,0.0049,A,A
-Prime Industries 32,general,3.844,3.84,0.004,B,B
-Prime Manufacturing 184,healthcare,3.523,3.5241,0.0011,B,B
-Prime Manufacturing 309,services,3.869,3.8596,0.0094,B,B
-Prime Manufacturing 310,services,3.577,3.6155,0.0385,B,B
-Prime Pvt Ltd 115,general,4.128,4.1239,0.0041,A,A
-Prime Pvt Ltd 128,services,3.802,3.58,0.222,B,B
-Prime Solutions 125,general,3.324,3.3223,0.0017,B,B
-Prime Solutions 204,general,2.842,2.8632,0.0212,C,C
-Prime Systems 214,services,4.114,4.0966,0.0174,A,A
-Prime Systems 286,services,3.289,3.4312,0.1422,C,B
-Prime Systems 490,services,4.406,4.0437,0.3623,A,A
-Prime Traders 152,general,2.964,2.957,0.007,C,C
-Prime Traders 174,general,4.146,4.1209,0.0251,A,A
-Prime Traders 350,general,3.467,3.4777,0.0107,B,B
-Prime Works 129,general,3.767,3.7804,0.0134,B,B
-Prime Works 18,trading,3.995,3.9713,0.0237,B,B
-Prime Works 23,manufacturing,3.932,3.7708,0.1612,B,B
-Prime Works 284,trading,3.718,3.6806,0.0374,B,B
-Prime Works 421,trading,4.103,4.0867,0.0163,A,A
-Prime Works 91,trading,4.109,4.1119,0.0029,A,A
-Raj Associates 283,general,3.644,3.6542,0.0102,B,B
-Raj Associates 403,general,3.429,3.4562,0.0272,B,B
-Raj Associates 485,services,4.294,4.2713,0.0227,A,A
-Raj Associates 491,trading,3.545,3.5597,0.0147,B,B
-Raj Corp 157,trading,3.782,3.7935,0.0115,B,B
-Raj Corp 191,manufacturing,3.353,3.356,0.003,B,B
-Raj Corp 34,services,2.764,2.8951,0.1311,C,C
-Raj Corp 431,services,3.479,3.5736,0.0946,B,B
-Raj Enterprises 140,general,3.103,3.1104,0.0074,C,C
-Raj Enterprises 263,trading,3.545,3.8542,0.3092,B,B
-Raj Industries 108,services,2.977,2.9732,0.0038,C,C
-Raj Industries 418,general,3.84,3.8427,0.0027,B,B
-Raj Manufacturing 12,services,3.347,3.3634,0.0164,B,B
-Raj Manufacturing 324,healthcare,3.878,3.8419,0.0361,B,B
-Raj Pvt Ltd 208,healthcare,3.655,3.6328,0.0222,B,B
-Raj Solutions 256,general,3.519,3.5238,0.0048,B,B
-Raj Solutions 27,general,3.752,3.7132,0.0388,B,B
-Raj Systems 194,general,3.579,3.5824,0.0034,B,B
-Raj Systems 323,general,3.263,3.2453,0.0177,C,C
-Raj Systems 376,services,3.561,3.5461,0.0149,B,B
-Raj Systems 445,general,4.058,3.8113,0.2467,A,B
-Raj Systems 465,services,4.156,4.1377,0.0183,A,A
-Raj Traders 104,healthcare,3.379,3.37,0.009,B,B
-Raj Traders 274,general,3.081,3.0794,0.0016,C,C
-Raj Traders 374,manufacturing,3.485,3.4831,0.0019,B,B
-Raj Works 387,general,3.886,3.8948,0.0088,B,B
-Sai Associates 2,general,4.294,4.2772,0.0168,A,A
-Sai Corp 320,trading,4.128,4.1363,0.0083,A,A
-Sai Corp 333,trading,4.244,4.2299,0.0141,A,A
-Sai Corp 373,services,3.351,3.2754,0.0756,B,C
-Sai Corp 446,trading,4.073,4.0838,0.0108,A,A
-Sai Enterprises 180,services,3.295,3.2812,0.0138,C,C
-Sai Enterprises 386,services,4.334,4.3336,0.0004,A,A
-Sai Enterprises 48,trading,3.755,3.7679,0.0129,B,B
-Sai Industries 155,services,3.528,3.4631,0.0649,B,B
-Sai Industries 337,general,3.587,3.5168,0.0702,B,B
-Sai Industries 37,services,4.172,4.1896,0.0176,A,A
-Sai Manufacturing 239,trading,3.008,3.0533,0.0453,C,C
-Sai Manufacturing 246,services,3.504,3.4916,0.0124,B,B
-Sai Manufacturing 3,general,3.925,3.9309,0.0059,B,B
-Sai Manufacturing 325,trading,3.624,3.6424,0.0184,B,B
-Sai Pvt Ltd 80,trading,3.96,3.9595,0.0005,B,B
-Sai Solutions 261,services,3.942,3.9417,0.0003,B,B
-Sai Solutions 426,services,4.133,4.1402,0.0072,A,A
-Sai Solutions 460,services,3.811,3.6255,0.1855,B,B
-Sai Solutions 76,manufacturing,3.995,4.015,0.02,B,A
-Sai Solutions 79,general,2.964,2.969,0.005,C,C
-Sai Systems 202,general,4.078,3.9619,0.1161,A,B
-Sai Systems 277,trading,3.509,3.5154,0.0064,B,B
-Sai Systems 442,healthcare,3.654,3.6756,0.0216,B,B
-Sai Traders 124,manufacturing,3.87,3.8173,0.0527,B,B
-Sai Traders 273,trading,3.665,3.671,0.006,B,B
-Sai Traders 300,services,2.816,2.8409,0.0249,C,C
-Sai Traders 372,services,3.709,3.7239,0.0149,B,B
-Sai Traders 433,general,4.005,3.8485,0.1565,A,B
-Sai Works 340,manufacturing,3.927,3.9381,0.0111,B,B
-Sai Works 452,services,4.152,4.1403,0.0117,A,A
-Shree Associates 106,general,3.443,3.5369,0.0939,B,B
-Shree Associates 130,general,3.281,3.2775,0.0035,C,C
-Shree Associates 195,general,3.976,3.9603,0.0157,B,B
-Shree Associates 205,general,3.34,3.3635,0.0235,B,B
-Shree Associates 217,healthcare,3.392,3.1392,0.2528,B,C
-Shree Associates 226,general,3.813,3.8068,0.0062,B,B
-Shree Associates 402,manufacturing,4.3,4.2914,0.0086,A,A
-Shree Associates 458,general,3.672,3.6741,0.0021,B,B
-Shree Associates 51,services,3.412,3.4177,0.0057,B,B
-Shree Associates 53,healthcare,3.454,3.4561,0.0021,B,B
-Shree Corp 345,trading,3.56,3.7443,0.1843,B,B
-Shree Corp 380,trading,3.806,3.7933,0.0127,B,B
-Shree Enterprises 107,general,2.99,2.9683,0.0217,C,C
-Shree Enterprises 111,trading,3.881,3.8928,0.0118,B,B
-Shree Enterprises 175,trading,4.082,4.0798,0.0022,A,A
-Shree Enterprises 270,services,3.893,3.9272,0.0342,B,B
-Shree Enterprises 354,general,4.039,4.0386,0.0004,A,A
-Shree Industries 381,healthcare,4.001,3.9882,0.0128,A,B
-Shree Manufacturing 105,general,3.362,3.3575,0.0045,B,B
-Shree Manufacturing 252,general,3.614,3.6257,0.0117,B,B
-Shree Manufacturing 397,services,3.556,3.5664,0.0104,B,B
-Shree Manufacturing 425,services,3.351,3.3742,0.0232,B,B
-Shree Manufacturing 448,general,3.711,3.5102,0.2008,B,B
-Shree Manufacturing 494,manufacturing,4.126,4.1138,0.0122,A,A
-Shree Manufacturing 55,services,3.545,3.5743,0.0293,B,B
-Shree Manufacturing 68,general,3.355,3.3135,0.0415,B,B
-Shree Pvt Ltd 240,services,3.455,3.5995,0.1445,B,B
-Shree Pvt Ltd 291,manufacturing,3.374,3.3665,0.0075,B,B
-Shree Pvt Ltd 329,manufacturing,3.368,3.3842,0.0162,B,B
-Shree Pvt Ltd 411,manufacturing,3.443,3.44,0.003,B,B
-Shree Pvt Ltd 476,general,3.81,3.8313,0.0213,B,B
-Shree Pvt Ltd 61,services,3.887,3.9608,0.0738,B,B
-Shree Solutions 298,services,4.144,4.1299,0.0141,A,A
-Shree Solutions 301,general,2.956,2.9486,0.0074,C,C
-Shree Solutions 429,general,3.959,3.9316,0.0274,B,B
-Shree Solutions 479,general,4.157,4.1515,0.0055,A,A
-Shree Solutions 75,manufacturing,3.389,3.3982,0.0092,B,B
-Shree Systems 13,healthcare,2.564,2.5648,0.0008,C,C
-Shree Systems 15,trading,3.904,3.9118,0.0078,B,B
-Shree Systems 234,services,3.914,3.8693,0.0447,B,B
-Shree Systems 428,healthcare,3.048,3.038,0.01,C,C
-Shree Systems 451,general,3.564,3.5759,0.0119,B,B
-Shree Traders 165,general,3.486,3.484,0.002,B,B
-Shree Traders 267,general,3.723,3.7248,0.0018,B,B
-Shree Traders 289,general,3.908,3.9024,0.0056,B,B
-Shree Traders 459,general,3.558,3.5595,0.0015,B,B
-Shree Traders 66,services,3.997,4.0147,0.0177,B,A
-Shree Traders 96,services,2.976,3.283,0.307,C,C
-Shree Works 196,general,3.598,3.6027,0.0047,B,B
-Shree Works 89,healthcare,3.408,3.4169,0.0089,B,B
-Star Associates 179,general,3.719,3.7176,0.0014,B,B
-Star Corp 346,trading,3.746,3.7328,0.0132,B,B
-Star Corp 355,general,3.914,3.9147,0.0007,B,B
-Star Corp 447,general,3.798,3.7868,0.0112,B,B
-Star Corp 489,healthcare,3.965,3.9875,0.0225,B,B
-Star Corp 84,general,3.401,3.4213,0.0203,B,B
-Star Enterprises 171,general,3.641,3.6896,0.0486,B,B
-Star Industries 10,healthcare,3.874,3.904,0.03,B,B
-Star Industries 413,general,3.97,3.9667,0.0033,B,B
-Star Industries 432,services,2.71,2.7242,0.0142,C,C
-Star Industries 44,manufacturing,3.995,3.9866,0.0084,B,B
-Star Manufacturing 218,services,3.843,3.8341,0.0089,B,B
-Star Manufacturing 391,general,4.394,4.3625,0.0315,A,A
-Star Manufacturing 394,services,4.157,4.1508,0.0062,A,A
-Star Manufacturing 444,trading,3.533,3.5413,0.0083,B,B
-Star Pvt Ltd 142,manufacturing,3.16,3.1718,0.0118,C,C
-Star Pvt Ltd 231,general,4.452,4.2423,0.2097,A,A
-Star Pvt Ltd 389,manufacturing,3.613,3.6941,0.0811,B,B
-Star Pvt Ltd 393,general,3.536,3.5227,0.0133,B,B
-Star Solutions 255,general,3.829,3.834,0.005,B,B
-Star Solutions 371,general,3.161,3.1421,0.0189,C,C
-Star Solutions 7,general,3.878,3.8512,0.0268,B,B
-Star Systems 113,trading,3.849,3.8453,0.0037,B,B
-Star Systems 230,general,3.646,3.6565,0.0105,B,B
-Star Systems 249,healthcare,3.409,3.3971,0.0119,B,B
-Star Systems 395,general,3.747,3.7388,0.0082,B,B
-Star Traders 173,healthcare,3.005,2.9751,0.0299,C,C
-Star Traders 307,services,3.462,3.5983,0.1363,B,B
-Star Traders 315,services,3.84,3.8487,0.0087,B,B
-Star Traders 63,general,3.998,4.0002,0.0022,B,A
-Star Traders 67,general,2.723,2.7234,0.0004,C,C
-Star Works 21,services,3.636,3.4068,0.2292,B,B
-Star Works 285,general,3.775,3.7794,0.0044,B,B
-Star Works 287,general,3.855,3.8471,0.0079,B,B
-Star Works 375,trading,3.11,3.1224,0.0124,C,C
-Star Works 493,general,3.108,3.1099,0.0019,C,C
-United Associates 190,services,3.389,3.3995,0.0105,B,B
-United Associates 8,trading,2.936,2.9347,0.0013,C,C
-United Corp 11,healthcare,3.784,3.9572,0.1732,B,B
-United Corp 146,general,3.953,3.9424,0.0106,B,B
-United Corp 359,services,3.509,3.5036,0.0054,B,B
-United Enterprises 132,general,3.464,3.3789,0.0851,B,B
-United Enterprises 147,general,3.377,3.3838,0.0068,B,B
-United Enterprises 327,general,3.989,3.9919,0.0029,B,B
-United Enterprises 486,general,3.423,3.4227,0.0003,B,B
-United Industries 265,general,2.723,2.7268,0.0038,C,C
-United Industries 377,general,2.895,2.8996,0.0046,C,C
-United Manufacturing 119,services,3.108,3.1041,0.0039,C,C
-United Manufacturing 260,general,2.966,2.9854,0.0194,C,C
-United Manufacturing 430,general,3.616,3.6249,0.0089,B,B
-United Pvt Ltd 163,general,4.138,4.1327,0.0053,A,A
-United Pvt Ltd 262,manufacturing,3.72,3.6445,0.0755,B,B
-United Pvt Ltd 292,general,3.294,3.304,0.01,C,B
-United Pvt Ltd 423,general,3.476,3.4753,0.0007,B,B
-United Solutions 148,services,3.875,3.8747,0.0003,B,B
-United Solutions 150,general,2.888,2.9109,0.0229,C,C
-United Solutions 33,trading,4.085,3.9055,0.1795,A,B
-United Solutions 437,general,4.274,4.1417,0.1323,A,A
-United Solutions 438,trading,3.233,3.2452,0.0122,C,C
-United Systems 271,general,3.29,3.2961,0.0061,C,C
-United Systems 362,trading,3.563,3.4208,0.1422,B,B
-United Systems 46,trading,3.326,3.4439,0.1179,B,B
-United Traders 288,general,3.772,3.7804,0.0084,B,B
-United Traders 52,general,3.884,3.843,0.041,B,B
-United Works 439,services,3.732,3.7336,0.0016,B,B
-United Works 99,services,3.273,3.3165,0.0435,C,B
+Company,Sector,Actual_NPA,Predicted_NPA,NPA_Probability,Correct
+Shree Joshi Services Pvt Ltd,Services,0,0,0.0,1
+United Patel Suppliers Pvt Ltd,Trading/Retail,1,1,1.0,1
+New Iyer Diagnostics Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Kumar InfoSystems Pvt Ltd,IT & Consulting,0,0,0.0,1
+Modern Sharma Polymers Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Bansal Works Pvt Ltd,Manufacturing,0,0,0.0,1
+New Kumar Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+Shree Bansal Distributors Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Kumar Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Allied Chopra Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+Supreme Joshi Fabricators Pvt Ltd,Manufacturing,1,1,1.0,1
+Apex Chopra Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+Apex Fernandez Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Verma Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Sharma Components Pvt Ltd,Manufacturing,0,0,0.0,1
+Progressive Iyer Works Pvt Ltd,Manufacturing,1,1,1.0,1
+Sri Bansal Enterprises Pvt Ltd,Services,0,0,0.0,1
+Apex Gupta Softech Pvt Ltd,IT & Consulting,1,1,1.0,1
+Sri Shah Consultants Pvt Ltd,Services,0,0,0.0,1
+Sri Sharma Group Pvt Ltd,Services,0,0,0.0,1
+Sri Chopra InfoSystems Pvt Ltd,IT & Consulting,0,0,0.0,1
+Apex Agarwal Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Joshi Agency Pvt Ltd,Services,0,0,0.0,1
+Modern Mishra Services Pvt Ltd,Services,1,1,1.0,1
+Shree Verma Network Pvt Ltd,Services,0,0,0.0,1
+National Patel Biotech Pvt Ltd,Healthcare,0,0,0.0,1
+Modern Fernandez Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+Modern Gupta Digitech Pvt Ltd,IT & Consulting,0,0,0.0,1
+National Singh Innovations Pvt Ltd,IT & Consulting,1,1,1.0,1
+National Bansal Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+United Pillai Softech Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Bansal Components Pvt Ltd,Manufacturing,1,1,1.0,1
+United Joshi Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Kumar Suppliers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Standard Singh Wholesale Pvt Ltd,Trading/Retail,0,0,0.0,1
+New Agarwal Diagnostics Pvt Ltd,Healthcare,0,0,0.0,1
+Supreme Desai Consultants Pvt Ltd,Services,0,0,0.0,1
+Standard Singh Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+Progressive Sharma Healthcare Pvt Ltd,Healthcare,0,0,0.0,1
+Global Mehta Consultants Pvt Ltd,Services,0,0,0.0,1
+Pioneer Fernandez Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+Shree Singh Network Pvt Ltd,Services,0,0,0.0,1
+Pioneer Nair Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Progressive Rao Wholesale Pvt Ltd,Trading/Retail,0,0,0.0,1
+Apex Patel Castings Pvt Ltd,Manufacturing,1,1,1.0,1
+Progressive Iyer InfoSystems Pvt Ltd,IT & Consulting,0,0,0.0,1
+Standard Fernandez Agency Pvt Ltd,Services,0,0,0.0,1
+Pioneer Agarwal Technologies Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Fernandez Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Apex Agarwal Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+National Rao Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Rao Clinics Pvt Ltd,Healthcare,1,1,1.0,1
+Prime Rao Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+Progressive Patel Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Sri Mehta Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+Shree Bansal Merchandise Pvt Ltd,Trading/Retail,0,0,0.0,1
+Shree Chopra Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+National Mishra Castings Pvt Ltd,Manufacturing,1,1,1.0,1
+Pioneer Iyer Machinery Pvt Ltd,Manufacturing,1,1,1.0,1
+Allied Iyer Ventures Pvt Ltd,Services,1,1,1.0,1
+Allied Singh Systems Pvt Ltd,Services,0,0,0.0,1
+Progressive Sharma Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Desai Biotech Pvt Ltd,Healthcare,0,0,0.0,1
+United Mehta Ventures Pvt Ltd,Services,0,0,0.0,1
+Prime Kumar Systems Pvt Ltd,Services,0,0,0.0,1
+Apex Mehta Digitech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Modern Agarwal Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+United Verma Healthcare Pvt Ltd,Healthcare,0,0,0.0,1
+Progressive Sharma Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Progressive Sharma Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Shah Healthcare Pvt Ltd,Healthcare,1,1,1.0,1
+New Reddy Machinery Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Bansal Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Allied Bansal Health Solutions Pvt Ltd,Healthcare,1,1,1.0,1
+Prime Sharma Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+New Joshi Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+Supreme Joshi Biotech Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Bansal Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Fernandez Network Pvt Ltd,Services,0,0,0.0,1
+United Fernandez Industries Pvt Ltd,Manufacturing,1,1,1.0,1
+Sri Bansal Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+Global Mehta Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+Apex Patel Enterprises Pvt Ltd,Services,0,0,0.0,1
+Prime Shah Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Supreme Bansal Associates Pvt Ltd,Services,0,0,0.0,1
+Allied Fernandez Consultants Pvt Ltd,Services,0,0,0.0,1
+New Iyer Biotech Pvt Ltd,Healthcare,1,1,1.0,1
+Prime Mehta Technologies Pvt Ltd,IT & Consulting,1,1,1.0,1
+Prime Shah Retailers Pvt Ltd,Trading/Retail,1,1,1.0,1
+Modern Agarwal Group Pvt Ltd,Services,0,0,0.0,1
+United Verma Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+Global Sharma Care Pvt Ltd,Healthcare,0,0,0.0,1
+Pioneer Singh Biotech Pvt Ltd,Healthcare,0,0,0.0,1
+Global Nair IT Solutions Pvt Ltd,IT & Consulting,0,0,0.0,1
+Allied Reddy Clinics Pvt Ltd,Healthcare,0,0,0.0,1
+National Bansal Network Pvt Ltd,Services,1,1,1.0,1
+Standard Gupta Softech Pvt Ltd,IT & Consulting,1,1,1.0,1
+Global Patel Systems Pvt Ltd,Services,0,0,0.0,1
+Supreme Shah Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+United Mishra Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Agarwal Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+New Desai IT Solutions Pvt Ltd,IT & Consulting,1,1,1.0,1
+Shree Gupta Services Pvt Ltd,Services,0,0,0.0,1
+Apex Gupta InfoSystems Pvt Ltd,IT & Consulting,1,1,1.0,1
+Shree Pillai Mart Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Iyer Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Pillai Ventures Pvt Ltd,Services,0,0,0.0,1
+Pioneer Verma Pharma Pvt Ltd,Healthcare,1,1,1.0,1
+New Verma Polymers Pvt Ltd,Manufacturing,0,0,0.0,1
+Supreme Chopra Engineering Pvt Ltd,Manufacturing,1,1,1.0,1
+Apex Joshi Network Pvt Ltd,Services,0,0,0.0,1
+New Bansal Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+United Verma Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+Supreme Gupta Pharma Pvt Ltd,Healthcare,1,1,1.0,1
+Shree Desai Digitech Pvt Ltd,IT & Consulting,1,1,1.0,1
+Pioneer Chopra Suppliers Pvt Ltd,Trading/Retail,1,1,1.0,1
+Shree Fernandez Medtech Pvt Ltd,Healthcare,0,0,0.0,1
+National Mehta Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Rao Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+Prime Agarwal Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Prime Pillai Healthcare Pvt Ltd,Healthcare,0,0,0.0,1
+Sri Chopra Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Patel Consultants Pvt Ltd,Services,1,1,1.0,1
+Apex Nair Industries Pvt Ltd,Manufacturing,1,1,1.0,1
+Supreme Shah Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+Sri Patel Solutions Pvt Ltd,Services,0,0,0.0,1
+National Sharma Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Rao Wholesale Pvt Ltd,Trading/Retail,1,1,1.0,1
+Prime Pillai Forge Pvt Ltd,Manufacturing,1,1,1.0,1
+Apex Mishra IT Solutions Pvt Ltd,IT & Consulting,0,0,0.0,1
+National Agarwal Group Pvt Ltd,Services,0,0,0.0,1
+Pioneer Mehta Fabricators Pvt Ltd,Manufacturing,1,1,1.0,1
+Global Reddy Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+National Reddy Consultants Pvt Ltd,Services,0,0,0.0,1
+National Iyer Bazaar Pvt Ltd,Trading/Retail,1,1,1.0,1
+Global Singh Systems Pvt Ltd,Services,0,0,0.0,1
+Modern Pillai IT Solutions Pvt Ltd,IT & Consulting,0,0,0.0,1
+Shree Shah Clinics Pvt Ltd,Healthcare,0,0,0.0,1
+Modern Chopra Enterprises Pvt Ltd,Services,0,0,0.0,1
+Global Agarwal Distributors Pvt Ltd,Trading/Retail,0,0,0.0,1
+Supreme Singh Wholesale Pvt Ltd,Trading/Retail,1,1,1.0,1
+Supreme Sharma Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+United Verma Enterprises Pvt Ltd,Services,0,0,0.0,1
+New Iyer Solutions Pvt Ltd,Services,1,1,1.0,1
+Sri Verma Network Pvt Ltd,Services,0,0,0.0,1
+Prime Desai Works Pvt Ltd,Manufacturing,0,0,0.0,1
+National Kumar Analytics Pvt Ltd,IT & Consulting,1,1,1.0,1
+Standard Patel Softech Pvt Ltd,IT & Consulting,1,1,1.0,1
+Sri Mishra Machinery Pvt Ltd,Manufacturing,1,1,1.0,1
+Allied Agarwal Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Verma Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+Progressive Mehta Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Kumar Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+Pioneer Pillai Systems Pvt Ltd,Services,0,0,0.0,1
+National Chopra Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Supreme Bansal Machinery Pvt Ltd,Manufacturing,1,1,1.0,1
+Standard Singh Infotech Pvt Ltd,IT & Consulting,1,1,1.0,1
+Allied Gupta Pharma Pvt Ltd,Healthcare,1,1,1.0,1
+National Gupta Works Pvt Ltd,Manufacturing,1,1,1.0,1
+United Iyer Medtech Pvt Ltd,Healthcare,0,0,0.0,1
+New Rao Ventures Pvt Ltd,Services,0,0,0.0,1
+Sri Kumar Analytics Pvt Ltd,IT & Consulting,0,0,0.0,1
+Pioneer Singh Technologies Pvt Ltd,IT & Consulting,0,0,0.0,1
+Sri Verma InfoSystems Pvt Ltd,IT & Consulting,1,1,1.0,1
+Sri Chopra Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Bansal Pharma Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Kumar Ventures Pvt Ltd,Services,1,1,1.0,1
+Apex Bansal Works Pvt Ltd,Manufacturing,0,0,0.0,1
+United Reddy Engineering Pvt Ltd,Manufacturing,1,1,1.0,1
+Global Verma Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Supreme Joshi IT Solutions Pvt Ltd,IT & Consulting,1,1,1.0,1
+Pioneer Mishra Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Shah Analytics Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Pillai Industries Pvt Ltd,Manufacturing,1,1,1.0,1
+United Joshi TechWorks Pvt Ltd,IT & Consulting,1,1,1.0,1
+United Joshi Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+Pioneer Joshi Medical Pvt Ltd,Healthcare,0,0,0.0,1
+Apex Iyer Solutions Pvt Ltd,Services,0,0,0.0,1
+Global Desai Distributors Pvt Ltd,Trading/Retail,0,0,0.0,1
+United Agarwal Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Shree Kumar Group Pvt Ltd,Services,0,0,0.0,1
+Shree Rao Forge Pvt Ltd,Manufacturing,1,1,1.0,1
+Apex Verma Wholesale Pvt Ltd,Trading/Retail,0,0,0.0,1
+Standard Shah Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+Sri Sharma Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Shree Joshi Innovations Pvt Ltd,IT & Consulting,1,1,1.0,1
+Global Singh Clinics Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Rao Digitech Pvt Ltd,IT & Consulting,1,1,1.0,1
+Standard Nair Technologies Pvt Ltd,IT & Consulting,1,1,1.0,1
+Shree Mehta Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Desai Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+Supreme Gupta Traders Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Nair Merchandise Pvt Ltd,Trading/Retail,1,1,1.0,1
+Apex Bansal Technologies Pvt Ltd,IT & Consulting,0,0,0.0,1
+Standard Fernandez Services Pvt Ltd,Services,0,0,0.0,1
+Sri Desai Network Pvt Ltd,Services,1,1,1.0,1
+Prime Chopra Healthcare Pvt Ltd,Healthcare,0,0,0.0,1
+Standard Nair Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+United Reddy Mart Pvt Ltd,Trading/Retail,1,1,1.0,1
+Shree Fernandez Pharma Pvt Ltd,Healthcare,1,1,1.0,1
+Pioneer Pillai Digitech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Verma Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Apex Kumar Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Allied Chopra Traders Pvt Ltd,Trading/Retail,1,1,1.0,1
+Apex Chopra Digitech Pvt Ltd,IT & Consulting,0,0,0.0,1
+National Nair Components Pvt Ltd,Manufacturing,1,1,1.0,1
+Sri Reddy Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Kumar Digitech Pvt Ltd,IT & Consulting,1,1,1.0,1
+New Patel Machinery Pvt Ltd,Manufacturing,1,1,1.0,1
+Progressive Bansal Works Pvt Ltd,Manufacturing,1,1,1.0,1
+Shree Kumar Technologies Pvt Ltd,IT & Consulting,0,0,0.0,1
+Standard Gupta Biotech Pvt Ltd,Healthcare,0,0,0.0,1
+Global Rao Softech Pvt Ltd,IT & Consulting,1,1,1.0,1
+United Kumar Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+New Sharma Health Solutions Pvt Ltd,Healthcare,1,1,1.0,1
+Shree Bansal Components Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Nair Services Pvt Ltd,Services,0,0,0.0,1
+Progressive Gupta Pharma Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Iyer InfoSystems Pvt Ltd,IT & Consulting,0,0,0.0,1
+Prime Iyer Suppliers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Global Kumar Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Agarwal Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Singh Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Apex Verma Enterprises Pvt Ltd,Services,0,0,0.0,1
+Prime Shah Industries Pvt Ltd,Manufacturing,1,1,1.0,1
+Apex Nair Works Pvt Ltd,Manufacturing,0,0,0.0,1
+United Fernandez Wholesale Pvt Ltd,Trading/Retail,0,0,0.0,1
+Global Mishra Ventures Pvt Ltd,Services,0,0,0.0,1
+Shree Fernandez Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+Shree Fernandez TechWorks Pvt Ltd,IT & Consulting,1,1,1.0,1
+Sri Verma Clinics Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Shah Technologies Pvt Ltd,IT & Consulting,0,0,0.0,1
+Allied Bansal Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Reddy Ventures Pvt Ltd,Services,1,1,1.0,1
+Modern Iyer Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Iyer Care Pvt Ltd,Healthcare,0,0,0.0,1
+New Agarwal Agency Pvt Ltd,Services,1,1,1.0,1
+Apex Shah Machinery Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Iyer Softech Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Kumar Components Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Bansal Distributors Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Pillai Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+New Fernandez Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Pioneer Agarwal Services Pvt Ltd,Services,1,1,1.0,1
+Prime Singh Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+New Rao Suppliers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Agarwal Group Pvt Ltd,Services,0,0,0.0,1
+Shree Desai Retailers Pvt Ltd,Trading/Retail,1,1,1.0,1
+Modern Gupta Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+Supreme Mishra Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+Progressive Iyer Group Pvt Ltd,Services,0,0,0.0,1
+Supreme Mehta Agency Pvt Ltd,Services,0,0,0.0,1
+Standard Joshi Mart Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Mehta Enterprises Pvt Ltd,Services,1,1,1.0,1
+Global Rao Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Nair Digitech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Apex Shah Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+United Agarwal Clinics Pvt Ltd,Healthcare,1,1,1.0,1
+National Verma Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+Supreme Patel Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Chopra IT Solutions Pvt Ltd,IT & Consulting,0,0,0.0,1
+Supreme Bansal Mart Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Pillai Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+Global Desai IT Solutions Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Desai Commerce Pvt Ltd,Trading/Retail,1,1,1.0,1
+Supreme Kumar Clinics Pvt Ltd,Healthcare,1,1,1.0,1
+Progressive Agarwal Diagnostics Pvt Ltd,Healthcare,0,0,0.0,1
+Modern Verma Healthcare Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Patel Systems Pvt Ltd,Services,1,1,1.0,1
+Global Mishra Systems Pvt Ltd,Services,0,0,0.0,1
+Progressive Bansal Clinics Pvt Ltd,Healthcare,1,1,1.0,1
+National Agarwal Lifesciences Pvt Ltd,Healthcare,1,1,1.0,1
+Standard Agarwal Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+Apex Chopra Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+Standard Patel Technologies Pvt Ltd,IT & Consulting,0,0,0.0,1
+Supreme Iyer TechWorks Pvt Ltd,IT & Consulting,1,1,1.0,1
+Allied Reddy Medtech Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Singh Analytics Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Shah Care Pvt Ltd,Healthcare,1,1,1.0,1
+Supreme Patel Medical Pvt Ltd,Healthcare,0,0,0.0,1
+Modern Mehta Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+New Reddy Services Pvt Ltd,Services,0,0,0.0,1
+Global Sharma Services Pvt Ltd,Services,0,0,0.0,1
+Allied Singh Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+Prime Iyer Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Kumar Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Gupta Ventures Pvt Ltd,Services,1,1,1.0,1
+Global Singh Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Desai Associates Pvt Ltd,Services,0,0,0.0,1
+Apex Singh Technologies Pvt Ltd,IT & Consulting,1,1,1.0,1
+Pioneer Sharma Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Progressive Rao Components Pvt Ltd,Manufacturing,0,0,0.0,1
+Supreme Fernandez Lifesciences Pvt Ltd,Healthcare,1,1,1.0,1
+National Fernandez Agency Pvt Ltd,Services,0,0,0.0,1
+Progressive Gupta Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Apex Patel Analytics Pvt Ltd,IT & Consulting,0,0,0.0,1
+Modern Mehta Pharma Pvt Ltd,Healthcare,1,1,1.0,1
+Apex Verma Components Pvt Ltd,Manufacturing,1,1,1.0,1
+Modern Patel Innovations Pvt Ltd,IT & Consulting,1,1,1.0,1
+Allied Sharma Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Verma Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Iyer Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Joshi Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+United Desai Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+Standard Nair Clinics Pvt Ltd,Healthcare,1,1,1.0,1
+United Sharma Traders Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Shah Software Pvt Ltd,IT & Consulting,1,1,1.0,1
+Progressive Fernandez Services Pvt Ltd,Services,0,0,0.0,1
+United Mishra Pharma Pvt Ltd,Healthcare,1,1,1.0,1
+Allied Chopra Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Desai Associates Pvt Ltd,Services,0,0,0.0,1
+Supreme Gupta Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+New Bansal Machinery Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Agarwal Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+Progressive Agarwal Care Pvt Ltd,Healthcare,0,0,0.0,1
+Sri Rao Health Solutions Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Chopra Enterprises Pvt Ltd,Services,0,0,0.0,1
+Prime Bansal Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+United Reddy Industries Pvt Ltd,Manufacturing,1,1,1.0,1
+Allied Rao Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Kumar Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Sri Singh Diagnostics Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Kumar Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Prime Pillai Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Iyer Suppliers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Shree Gupta Health Solutions Pvt Ltd,Healthcare,0,0,0.0,1
+Apex Agarwal InfoSystems Pvt Ltd,IT & Consulting,0,0,0.0,1
+Pioneer Agarwal Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Kumar Network Pvt Ltd,Services,0,0,0.0,1
+Pioneer Joshi Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Desai Associates Pvt Ltd,Services,0,0,0.0,1
+Pioneer Chopra Care Pvt Ltd,Healthcare,1,1,1.0,1
+Progressive Sharma Industries Pvt Ltd,Manufacturing,1,1,1.0,1
+United Fernandez Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Fernandez Castings Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Shah Polymers Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Iyer Distributors Pvt Ltd,Trading/Retail,1,1,1.0,1
+Global Nair Medtech Pvt Ltd,Healthcare,0,0,0.0,1
+Modern Fernandez Agency Pvt Ltd,Services,1,1,1.0,1
+National Mehta Machinery Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Sharma Network Pvt Ltd,Services,0,0,0.0,1
+Sri Singh Consultants Pvt Ltd,Services,0,0,0.0,1
+Apex Verma Polymers Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Gupta Solutions Pvt Ltd,Services,1,1,1.0,1
+Sri Joshi Group Pvt Ltd,Services,1,1,1.0,1
+Supreme Pillai InfoSystems Pvt Ltd,IT & Consulting,0,0,0.0,1
+Pioneer Agarwal Digitech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Global Desai Components Pvt Ltd,Manufacturing,0,0,0.0,1
+Shree Sharma Services Pvt Ltd,Services,1,1,1.0,1
+Modern Rao IT Solutions Pvt Ltd,IT & Consulting,0,0,0.0,1
+National Fernandez Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+Pioneer Gupta Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+Prime Mishra TechWorks Pvt Ltd,IT & Consulting,1,1,1.0,1
+New Gupta Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Desai Works Pvt Ltd,Manufacturing,0,0,0.0,1
+Supreme Mehta Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Global Sharma Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+National Pillai Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Modern Kumar Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+Prime Iyer InfoSystems Pvt Ltd,IT & Consulting,0,0,0.0,1
+Modern Mishra Systems Pvt Ltd,Services,0,0,0.0,1
+Modern Reddy TechWorks Pvt Ltd,IT & Consulting,1,1,1.0,1
+United Mehta Associates Pvt Ltd,Services,0,0,0.0,1
+Sri Desai Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Shree Singh Wholesale Pvt Ltd,Trading/Retail,0,0,0.0,1
+Shree Chopra Network Pvt Ltd,Services,0,0,0.0,1
+Progressive Iyer Trading Co Pvt Ltd,Trading/Retail,1,1,1.0,1
+New Gupta Distributors Pvt Ltd,Trading/Retail,0,0,0.0,1
+Sri Singh Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+National Mehta Castings Pvt Ltd,Manufacturing,1,1,1.0,1
+Prime Fernandez Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Reddy Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Chopra Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Rao Pharma Pvt Ltd,Healthcare,0,0,0.0,1
+Supreme Joshi Polymers Pvt Ltd,Manufacturing,1,1,1.0,1
+Supreme Sharma Systems Pvt Ltd,Services,0,0,0.0,1
+Progressive Verma Commerce Pvt Ltd,Trading/Retail,1,1,1.0,1
+Modern Verma Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+New Reddy Healthcare Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Sharma Services Pvt Ltd,Services,0,0,0.0,1
+Global Shah Works Pvt Ltd,Manufacturing,1,1,1.0,1
+Pioneer Kumar Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+New Rao Innovations Pvt Ltd,IT & Consulting,1,1,1.0,1
+Allied Shah Mart Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Sharma Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+National Shah Care Pvt Ltd,Healthcare,1,1,1.0,1
+New Pillai Agency Pvt Ltd,Services,0,0,0.0,1
+Supreme Joshi Components Pvt Ltd,Manufacturing,1,1,1.0,1
+Sri Reddy Lifesciences Pvt Ltd,Healthcare,0,0,0.0,1
+Progressive Bansal Pharma Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Desai Commerce Pvt Ltd,Trading/Retail,1,1,1.0,1
+Shree Joshi Associates Pvt Ltd,Services,0,0,0.0,1
+Apex Pillai Network Pvt Ltd,Services,0,0,0.0,1
+Modern Singh Healthcare Pvt Ltd,Healthcare,1,1,1.0,1
+New Pillai Enterprises Pvt Ltd,Services,0,0,0.0,1
+Shree Gupta Commerce Pvt Ltd,Trading/Retail,1,1,1.0,1
+Progressive Iyer Distributors Pvt Ltd,Trading/Retail,0,0,0.0,1
+Supreme Shah Enterprises Pvt Ltd,Services,0,0,0.0,1
+Standard Joshi Care Pvt Ltd,Healthcare,0,0,0.0,1
+Sri Rao Medical Pvt Ltd,Healthcare,1,1,1.0,1
+Shree Chopra Machinery Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Fernandez Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+Allied Desai Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Prime Patel Lifesciences Pvt Ltd,Healthcare,1,1,1.0,1
+Shree Pillai Associates Pvt Ltd,Services,0,0,0.0,1
+Supreme Rao Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Singh Consultants Pvt Ltd,Services,1,1,1.0,1
+Allied Chopra Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Sharma Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Standard Chopra Components Pvt Ltd,Manufacturing,1,1,1.0,1
+United Nair Systems Pvt Ltd,Services,0,0,0.0,1
+Pioneer Mehta Retailers Pvt Ltd,Trading/Retail,1,1,1.0,1
+New Shah Retailers Pvt Ltd,Trading/Retail,0,0,0.0,1
+United Mehta Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Apex Rao TechWorks Pvt Ltd,IT & Consulting,1,1,1.0,1
+Modern Pillai Systems Pvt Ltd,Services,1,1,1.0,1
+Allied Shah Enterprises Pvt Ltd,Services,0,0,0.0,1
+National Fernandez Network Pvt Ltd,Services,1,1,1.0,1
+Sri Patel TechWorks Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Singh Pharma Pvt Ltd,Healthcare,0,0,0.0,1
+United Iyer Diagnostics Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Iyer Lifesciences Pvt Ltd,Healthcare,1,1,1.0,1
+Apex Kumar Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+National Bansal Enterprises Pvt Ltd,Services,1,1,1.0,1
+Supreme Desai Polymers Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Chopra IT Solutions Pvt Ltd,IT & Consulting,1,1,1.0,1
+Prime Nair Services Pvt Ltd,Services,0,0,0.0,1
+United Joshi Wholesale Pvt Ltd,Trading/Retail,0,0,0.0,1
+Pioneer Desai Ventures Pvt Ltd,Services,0,0,0.0,1
+Supreme Chopra Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Rao Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Pioneer Shah Clinics Pvt Ltd,Healthcare,0,0,0.0,1
+Pioneer Reddy TechWorks Pvt Ltd,IT & Consulting,1,1,1.0,1
+New Rao Polymers Pvt Ltd,Manufacturing,0,0,0.0,1
+Allied Iyer Forge Pvt Ltd,Manufacturing,1,1,1.0,1
+Supreme Kumar Health Solutions Pvt Ltd,Healthcare,0,0,0.0,1
+Shree Nair Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Reddy Medical Pvt Ltd,Healthcare,0,0,0.0,1
+National Iyer Medtech Pvt Ltd,Healthcare,1,1,1.0,1
+Supreme Gupta Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Progressive Agarwal Forge Pvt Ltd,Manufacturing,1,1,1.0,1
+New Mishra Traders Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Joshi Services Pvt Ltd,Services,0,0,0.0,1
+Sri Gupta Services Pvt Ltd,Services,0,0,0.0,1
+National Desai Diagnostics Pvt Ltd,Healthcare,0,0,0.0,1
+United Mishra Traders Pvt Ltd,Trading/Retail,0,0,0.0,1
+Supreme Nair Mart Pvt Ltd,Trading/Retail,0,0,0.0,1
+Progressive Mehta Healthcare Pvt Ltd,Healthcare,0,0,0.0,1
+Standard Sharma Systems Pvt Ltd,Services,1,1,1.0,1
+Modern Joshi Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Sharma Medtech Pvt Ltd,Healthcare,0,0,0.0,1
+Supreme Mehta Infotech Pvt Ltd,IT & Consulting,1,1,1.0,1
+Standard Patel Agency Pvt Ltd,Services,1,1,1.0,1
+Standard Desai Mart Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Fernandez Components Pvt Ltd,Manufacturing,0,0,0.0,1
+Progressive Singh Services Pvt Ltd,Services,1,1,1.0,1
+Shree Singh Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Global Verma Ventures Pvt Ltd,Services,1,1,1.0,1
+Shree Iyer Manufacturers Pvt Ltd,Manufacturing,0,0,0.0,1
+Prime Reddy Fabricators Pvt Ltd,Manufacturing,1,1,1.0,1
+Apex Reddy Forge Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Gupta Analytics Pvt Ltd,IT & Consulting,0,0,0.0,1
+Shree Verma Medtech Pvt Ltd,Healthcare,0,0,0.0,1
+Prime Gupta Analytics Pvt Ltd,IT & Consulting,1,1,1.0,1
+Allied Shah Commerce Pvt Ltd,Trading/Retail,0,0,0.0,1
+United Chopra Ventures Pvt Ltd,Services,0,0,0.0,1
+Prime Chopra Services Pvt Ltd,Services,0,0,0.0,1
+Modern Joshi Suppliers Pvt Ltd,Trading/Retail,0,0,0.0,1
+Shree Verma Engineering Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Chopra Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Fernandez Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+National Bansal Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+National Reddy Components Pvt Ltd,Manufacturing,0,0,0.0,1
+Allied Iyer Suppliers Pvt Ltd,Trading/Retail,1,1,1.0,1
+Modern Gupta Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Standard Reddy Distributors Pvt Ltd,Trading/Retail,0,0,0.0,1
+Pioneer Pillai Fabricators Pvt Ltd,Manufacturing,0,0,0.0,1
+Modern Chopra TechWorks Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Chopra Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+New Reddy Infotech Pvt Ltd,IT & Consulting,0,0,0.0,1
+Sri Reddy Analytics Pvt Ltd,IT & Consulting,0,0,0.0,1
+New Fernandez Medtech Pvt Ltd,Healthcare,0,0,0.0,1
+Apex Desai Consultants Pvt Ltd,Services,0,0,0.0,1
+New Gupta Analytics Pvt Ltd,IT & Consulting,1,1,1.0,1
+Supreme Shah Innovations Pvt Ltd,IT & Consulting,0,0,0.0,1
+Allied Reddy Traders Pvt Ltd,Trading/Retail,1,1,1.0,1
+Modern Kumar Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+Supreme Desai Network Pvt Ltd,Services,0,0,0.0,1
+National Fernandez Bazaar Pvt Ltd,Trading/Retail,0,0,0.0,1
+Modern Gupta Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+Standard Chopra Services Pvt Ltd,Services,0,0,0.0,1
+Modern Pillai Software Pvt Ltd,IT & Consulting,0,0,0.0,1
+Progressive Desai Polymers Pvt Ltd,Manufacturing,0,0,0.0,1
+Sri Joshi Industries Pvt Ltd,Manufacturing,0,0,0.0,1
+Standard Joshi Systems Pvt Ltd,Services,0,0,0.0,1
+Shree Rao Systems Pvt Ltd,Services,0,0,0.0,1
+New Agarwal TechWorks Pvt Ltd,IT & Consulting,0,0,0.0,1
+National Singh Manufacturers Pvt Ltd,Manufacturing,1,1,1.0,1
+Sri Gupta Trading Co Pvt Ltd,Trading/Retail,0,0,0.0,1
+Sri Sharma Merchandise Pvt Ltd,Trading/Retail,1,1,1.0,1
